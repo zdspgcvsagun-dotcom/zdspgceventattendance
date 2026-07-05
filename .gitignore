@@ -1,0 +1,6 @@
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+mail_config.php
+.env

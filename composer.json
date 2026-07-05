@@ -1,0 +1,8 @@
+{
+  "name": "zdspgc/event-attendance",
+  "description": "ZDSPGC Event Attendance System",
+  "type": "project",
+  "require": {
+    "php": ">=7.4"
+  }
+}

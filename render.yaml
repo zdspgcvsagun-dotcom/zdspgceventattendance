@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: zdspgc-event-attendance
+    env: php
+    plan: free
+    buildCommand: ""
+    startCommand: ""
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: zdspgc-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: zdspgc-db
+          property: port
+      - key: DB_USER
+        fromDatabase:
+          name: zdspgc-db
+          property: user
+      - key: DB_PASS
+        fromDatabase:
+          name: zdspgc-db
+          property: password
+      - key: DB_NAME
+        fromDatabase:
+          name: zdspgc-db
+          property: database
+
+databases:
+  - name: zdspgc-db
+    plan: free
+    databaseName: qr_attendance
+    user: qr_attendance_user
